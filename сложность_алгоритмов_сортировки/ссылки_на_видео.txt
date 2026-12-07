@@ -1,0 +1,12 @@
+bubble sort:
+    https://youtu.be/0BkoXZBbhfU
+
+insertion sort:
+    https://youtu.be/8mJ-OhcfpYg
+
+selection sort:
+    https://www.youtube.com/watch?v=g-PGLbMth_g
+
+merge sort:
+    https://youtu.be/XLElY_2NQy4
+    https://www.youtube.com/watch?v=3j0SWDX4AtU&t=12s
